@@ -1,0 +1,176 @@
+:root {
+  --couleur-principale: #8c5a2b;
+  --couleur-bouton: #d99b26;
+  --couleur-fond: #faf7f2;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--couleur-fond);
+  color: #222;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+header {
+  background-color: white;
+  border-bottom: 1px solid #ddd;
+  padding: 15px 30px;
+}
+
+.barre {
+  max-width: 1000px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.barre h1 {
+  font-size: 22px;
+  font-weight: bold;
+  color: var(--couleur-principale);
+}
+
+.barre nav {
+  display: flex;
+  gap: 20px;
+}
+
+.barre nav a {
+  text-decoration: none;
+  color: #222;
+  font-weight: 500;
+}
+
+.barre nav a:hover {
+  color: var(--couleur-principale);
+}
+
+main {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.cartep {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.cartep img {
+  width: 45%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.cartep h1 {
+  font-size: 26px;
+  margin-bottom: 10px;
+  text-transform: capitalize;
+}
+
+.p1 {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--couleur-principale);
+  margin-bottom: 10px;
+}
+
+.P2 {
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.btn {
+  background-color: var(--couleur-bouton);
+  color: black;
+  font-weight: bold;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: var(--couleur-principale);
+  color: white;
+}
+
+.cartes {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.cartes h1 {
+  grid-column: 1 / -1;
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.cartes article {
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.cartes article img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.cartes article h2 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.cartes article p {
+  font-weight: bold;
+  color: var(--couleur-principale);
+}
+
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+  .barre {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .cartep {
+    flex-direction: column;
+  }
+
+  .cartep img {
+    width: 100%;
+  }
+
+  .cartes {
+    grid-template-columns: 1fr;
+  }
+}
